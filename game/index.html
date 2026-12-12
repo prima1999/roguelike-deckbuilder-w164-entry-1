@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberdeep — A Roguelike Deckbuilder</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud" class="hud" aria-label="Run status"></header>
+
+  <main>
+    <section id="screen-title" class="screen active"></section>
+    <section id="screen-map" class="screen"></section>
+    <section id="screen-combat" class="screen"></section>
+    <section id="screen-reward" class="screen"></section>
+    <section id="screen-shop" class="screen"></section>
+    <section id="screen-rest" class="screen"></section>
+    <section id="screen-event" class="screen"></section>
+    <section id="screen-end" class="screen"></section>
+  </main>
+
+  <div id="deck-overlay" class="deck-overlay" aria-label="Deck viewer"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
